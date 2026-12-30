@@ -12,7 +12,7 @@ I’m studying Computer Science and Engineering at Brainware University (B.Tech,
 
 Book adjacent seats, complete checkout and scan QR tickets. PostgreSQL row locks keep group reservations atomic. Redis Pub/Sub and Socket.IO distribute seat changes.
 
-In each of [three local tests](https://github.com/Suryacodeshere/TickrFlow#reservation-latency), 50 accounts requested one seat concurrently. One request secured the hold and 49 received HTTP 409.
+In each of [three local k6 runs](https://github.com/Suryacodeshere/TickrFlow#single-seat-k6-benchmark), 1,100 virtual users requested the same seat over three seconds. One request secured the hold and the other 1,099 received HTTP 409.
 
 ### [MailFlow](https://github.com/Suryacodeshere/MailFlow) · [Try the guest demo](https://mailflow-surya.vercel.app/demo)
 
